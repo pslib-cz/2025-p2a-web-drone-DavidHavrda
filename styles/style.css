@@ -1,0 +1,31 @@
+@layer reset, init, design;
+
+@import url(./normalize.css) layer(reset);
+@import url();
+@layer design{
+    :root{
+        color-scheme: light dark;
+        --header-bg-color: light-dark(#383e40, #383e40);
+        --header-text-color: light-dark( #fff, #fff);
+        --primary-color: light-dark( #66D4D4, #2b5a5a);
+        --secondary-color: light-dark(#fff, #fff);
+        --text-color: light-dark(#0000, #fff);
+
+    }
+    html{
+        font-family: "Open Sans", "sans-serif";
+        font-size: 100%;
+        color: var(--text-color);
+    }
+    .header {
+        background-image: url("../images/header-2560w.webp");
+        background-size: cover;
+        background-position: top left;
+        background-color: var(--header-bg-color);
+        line-height: 1.5;
+    }
+    .header__link{
+        text-align: center;
+        padding-top: 1em ;
+    }
+}
