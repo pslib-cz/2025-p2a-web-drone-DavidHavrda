@@ -1,31 +1,119 @@
 @layer reset, init, design;
 
 @import url(./normalize.css) layer(reset);
-@import url();
-@layer design{
-    :root{
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@layer init {
+    :root {
         color-scheme: light dark;
         --header-bg-color: light-dark(#383e40, #383e40);
         --header-text-color: light-dark( #fff, #fff);
         --primary-color: light-dark( #66D4D4, #2b5a5a);
         --secondary-color: light-dark(#fff, #fff);
         --text-color: light-dark(#0000, #fff);
-
+        --bg-color: light-dark(#fff, #000);
     }
-    html{
+    html {
         font-family: "Open Sans", "sans-serif";
         font-size: 100%;
         color: var(--text-color);
     }
+}
+
+@layer design{
+    body{
+        background-color: var(--bg-color);
+    }
+    
     .header {
         background-image: url("../images/header-2560w.webp");
         background-size: cover;
         background-position: top left;
         background-color: var(--header-bg-color);
         line-height: 1.5;
+        padding: 1em;
+        margin-bottom: 1em;
+    }
+    .header__nav{
+        text-align: center;
     }
     .header__link{
-        text-align: center;
+        display: inline-block;
         padding-top: 1em ;
     }
+    .button{
+        border: none;
+        border-radius: .5rem;
+        background-color: white;
+        color: black;
+        font-size: 1em;
+        padding: 0.5em 1em;
+        text-decoration: none;
+        cursor: pointer;
+        display: inline-block;
+    }
+    .button--light{
+        background-color: var(--secondary-color);
+        color: var(--text-color);
+    }
+    .button--aqua{
+        background-color: aqua;
+        color: var(--text-color);
+    }
+    h2{
+        padding-bottom: 1em;
+    }
+    h4{
+        font-size: 32px;
+        margin: 0;
+    }
+    h5{
+        font-size: 64px;
+        margin: 0;
+    }
+    .main{
+        padding: 1em;
+    }
+    .figure-image{
+        max-width: 100%;
+        margin-bottom: .1em;
+    }
+    figure{
+        margin: 1em 0;
+    }
+    figcaption{
+        text-align: center;
+    }
+    ul li::marker{
+        color: #5fc5c5;
+        font-size: 1.5em;
+    }
+    .div-gray{
+        border: none;
+        
+        background-color: #3B3E40;
+        align-items: center;
+        padding: 1em;
+        margin-top: 1em;
+        text-align: center;
+    }
+    .div-img{
+        margin: 1em 0;
+    }
+    title{
+        margin: 0;
+        font-size: 18px;
+    }
+    .h-under{
+        font-family: "Open Sans";
+        font-size: 20px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: 125%;
+    }
+    footer{
+        padding: 1em 0;
+        text-align: center;
+        background-color: #3B3E40;
+    }
+
 }
